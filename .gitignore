@@ -1,0 +1,18 @@
+# Build products
+nucount_map
+extract_reference
+analyze_coverage
+evaluate_assignments
+*.o
+*.out
+
+# Runtime outputs
+*.csv
+*.xlsx
+*_create_excel.py
+command_output_information_new.txt
+smoke/
+
+# Editor and OS
+*~
+.DS_Store

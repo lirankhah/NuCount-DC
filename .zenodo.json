@@ -1,0 +1,38 @@
+{
+  "title": "NuCount-DC: Divide-and-Conquer Nucleotide-Count Filtering for Reference-Based E. coli Strain Detection",
+  "version": "1.0.0",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "mit",
+  "language": "eng",
+  "description": "NuCount-DC is a reference-based method for Escherichia coli strain detection. It compares the nucleotide counts of each read with those of every equal-length reference window, applies a two-level divide-and-conquer count filter, and verifies the remaining windows position by position on both strands. Source code accompanying the manuscript submitted to Bioinformatics Advances.",
+  "keywords": [
+    "strain identification",
+    "metagenomics",
+    "Escherichia coli",
+    "nucleotide counting",
+    "divide and conquer"
+  ],
+  "creators": [
+    {
+      "name": "Irankhah, Leili",
+      "affiliation": "Computer Engineering Department, Ferdowsi University of Mashhad, Mashhad, Iran",
+      "orcid": "0009-0004-2393-5404"
+    },
+    {
+      "name": "Savadi, Abdorreza",
+      "affiliation": "Computer Engineering Department, Ferdowsi University of Mashhad, Mashhad, Iran",
+      "orcid": "0000-0001-9767-1959"
+    },
+    {
+      "name": "Naghibzadeh, Mahmoud",
+      "affiliation": "Computer Engineering Department, Ferdowsi University of Mashhad, Mashhad, Iran",
+      "orcid": "0000-0002-0480-8571"
+    },
+    {
+      "name": "Khorsand, Babak",
+      "affiliation": "Computer Engineering Department, Ferdowsi University of Mashhad, Mashhad, Iran",
+      "orcid": "0000-0002-1585-3909"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the manuscript and this software using the metadata in this file."
+type: software
+title: "NuCount-DC: Divide-and-Conquer Nucleotide-Count Filtering for Reference-Based E. coli Strain Detection"
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/lirankhah/NuCount-DC"
+abstract: "NuCount-DC is a reference-based method for Escherichia coli strain detection. It compares the nucleotide counts of each read with those of every equal-length reference window, applies a two-level divide-and-conquer count filter, and verifies the remaining windows position by position on both strands."
+keywords:
+  - strain identification
+  - metagenomics
+  - Escherichia coli
+  - nucleotide counting
+  - divide and conquer
+authors:
+  - family-names: Irankhah
+    given-names: Leili
+    affiliation: "Computer Engineering Department, Ferdowsi University of Mashhad, Mashhad, Iran"
+    orcid: "https://orcid.org/0009-0004-2393-5404"
+  - family-names: Savadi
+    given-names: Abdorreza
+    affiliation: "Computer Engineering Department, Ferdowsi University of Mashhad, Mashhad, Iran"
+    orcid: "https://orcid.org/0000-0001-9767-1959"
+    email: savadi@ferdowsi.um.ac.ir
+  - family-names: Naghibzadeh
+    given-names: Mahmoud
+    affiliation: "Computer Engineering Department, Ferdowsi University of Mashhad, Mashhad, Iran"
+    orcid: "https://orcid.org/0000-0002-0480-8571"
+  - family-names: Khorsand
+    given-names: Babak
+    affiliation: "Computer Engineering Department, Ferdowsi University of Mashhad, Mashhad, Iran"
+    orcid: "https://orcid.org/0000-0002-1585-3909"
+preferred-citation:
+  type: article
+  title: "NuCount-DC: Divide-and-Conquer Nucleotide-Count Filtering for Reference-Based E. coli Strain Detection"
+  journal: "Bioinformatics Advances"
+  status: submitted
+  year: 2026
+  authors:
+    - family-names: Irankhah
+      given-names: Leili
+      affiliation: "Computer Engineering Department, Ferdowsi University of Mashhad, Mashhad, Iran"
+      orcid: "https://orcid.org/0009-0004-2393-5404"
+    - family-names: Savadi
+      given-names: Abdorreza
+      affiliation: "Computer Engineering Department, Ferdowsi University of Mashhad, Mashhad, Iran"
+      orcid: "https://orcid.org/0000-0001-9767-1959"
+      email: savadi@ferdowsi.um.ac.ir
+    - family-names: Naghibzadeh
+      given-names: Mahmoud
+      affiliation: "Computer Engineering Department, Ferdowsi University of Mashhad, Mashhad, Iran"
+      orcid: "https://orcid.org/0000-0002-0480-8571"
+    - family-names: Khorsand
+      given-names: Babak
+      affiliation: "Computer Engineering Department, Ferdowsi University of Mashhad, Mashhad, Iran"
+      orcid: "https://orcid.org/0000-0002-1585-3909"
