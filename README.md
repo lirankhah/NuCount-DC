@@ -24,6 +24,8 @@ and the list of the 200 reference assemblies used in the study (`data/ref_list_2
 | `src/analyze_coverage.cpp` | Read weighting, coverage, breadth and (weighted) relative abundance per reference |
 | `src/evaluate_assignments.cpp` | Assignment-accuracy metrics (Weight-1 counts, total weight, precision, recall, F1) for simulated reads |
 | `data/ref_list_200.txt` | File names of the 200 reference assemblies, in the order used in the analysis |
+| `data/test_strains_21.tsv` | The 21-genome reference set: strain names, NCBI assembly accessions and notes |
+| `data/README_data.md` | Description of the data files, the background metagenome and the simulated reads |
 | `tests/` | Synthetic data generator and an end-to-end smoke test |
 | `Makefile` | Build rules |
 
@@ -120,7 +122,7 @@ The programs do not download data. The evaluation data were prepared as follows.
 ncbi-genome-download bacteria -l complete -g Escherichia -H -F all -o ref_genomes
 ```
 
-Two reference sets were used: 21 genomes and 200 assembly files. The 200 file names are listed in `data/ref_list_200.txt`. All 200 assemblies are *E. coli*. The 21-genome set covers phylogroups A (5), B1 (6), B2 (6), D (2) and E (2), assigned with ClermonTyping and confirmed with EzClermont; the four strains used to simulate samples (UTI89, SEC470, Sakai, 24377A) belong to phylogroups B2, A, E and B1. The list of the 21 genomes is not included in this release.
+Two reference sets were used: 21 genomes and 200 assembly files. The 200 file names are listed in `data/ref_list_200.txt`. All 200 assemblies are *E. coli*. The 21-genome set covers phylogroups A (5), B1 (6), B2 (6), D (2) and E (2), assigned with ClermonTyping and confirmed with EzClermont; the four strains used to simulate samples (UTI89, SEC470, Sakai, 24377A) belong to phylogroups B2, A, E and B1. The 21 genomes are listed in `data/test_strains_21.tsv` (see `data/README_data.md`).
 
 Note on `data/ref_list_200.txt`: the list is kept exactly as used. It contains `GCA_000148605.1_ASM14860v1_genomic.fna` and `GCF_000148605.1_ASM14860v1_genomic.fna` (GenBank and RefSeq copies of the same assembly), and two versions of the Sakai assembly (`GCF_000008865.1` and `GCF_000008865.2`), so it has fewer than 200 distinct genomes.
 
